@@ -1,0 +1,5 @@
+# It's recommended to use the ipynb file 
+# To run locally:
+# Construct KG: Run build_neo4j_graph first. Be sure to connect to a Graph database like auraDB (Neo4j) with you credentials
+
+# Run after KG construction: Query from the graph and provide your prompr in the promp variable
